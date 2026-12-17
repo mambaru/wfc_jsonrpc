@@ -1,10 +1,10 @@
 cmake_minimum_required(VERSION 3.10)
 
-project(wfc_jsonrpc VERSION "0.9.8")
+project(wfc_jsonrpc VERSION "0.9.9")
 
 include(cmake/ci.cmake)
 
-wci_submodule(NAME wfc SUPERMODULE )
+wci_submodule(NAME wfc SUPERMODULE DIRECT)
 enable_stat()
 
 add_subdirectory(utilites)
